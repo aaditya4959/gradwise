@@ -1,1 +1,2 @@
 # gradwise
+A backpropagation engine
